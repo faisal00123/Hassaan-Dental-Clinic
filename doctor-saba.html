@@ -1,0 +1,206 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Saba â€“ Hassaan Dental Clinic</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .doctor-profile-hero {
+            background: linear-gradient(135deg, #7b2d8b 0%, #c77dff 100%);
+            padding: 100px 0 60px;
+            color: #fff;
+        }
+        .doctor-profile-hero .container {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+        .doctor-profile-hero img {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid rgba(255,255,255,0.4);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+            flex-shrink: 0;
+        }
+        .doctor-hero-info h1 { font-size: 2.4rem; margin-bottom: 8px; }
+        .doctor-hero-info .degree-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            border: 1px solid rgba(255,255,255,0.4);
+            padding: 6px 16px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-bottom: 16px;
+        }
+        .doctor-hero-info p {
+            font-size: 1.05rem;
+            opacity: 0.92;
+            max-width: 520px;
+            line-height: 1.7;
+        }
+        .profile-section { padding: 70px 0; background: #f9fafb; }
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+        @media (max-width: 768px) {
+            .profile-grid { grid-template-columns: 1fr; }
+            .doctor-profile-hero .container { flex-direction: column; text-align: center; }
+        }
+        .profile-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+        }
+        .profile-card h3 {
+            color: #7b2d8b;
+            font-size: 1.2rem;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .profile-card ul { list-style: none; padding: 0; }
+        .profile-card ul li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+            color: #444;
+            font-size: 0.97rem;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .profile-card ul li:last-child { border-bottom: none; }
+        .profile-card ul li i { color: #7b2d8b; margin-top: 3px; flex-shrink: 0; }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            opacity: 0.85;
+            transition: opacity 0.2s;
+            margin-bottom: 24px;
+        }
+        .back-btn:hover { opacity: 1; }
+        .book-cta { text-align: center; padding: 60px 20px; background: #fff; }
+        .book-cta h2 { margin-bottom: 12px; color: #7b2d8b; }
+        .book-cta p { color: #666; margin-bottom: 28px; }
+        .book-cta .btn {
+            background: #7b2d8b;
+            color: #fff;
+            padding: 14px 36px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .book-cta .btn:hover { background: #5e2070; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-tooth"></i>
+                <h1>Hassaan Dental Clinic</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#doctors">Doctors</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="index.html#booking" class="btn">Book Appointment</a></li>
+                </ul>
+                <div class="mobile-menu"><i class="fas fa-bars"></i></div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="doctor-profile-hero">
+        <div class="container">
+            <img src="images/dr. saba.png" alt="Dr. Saba" loading="lazy">
+            <div class="doctor-hero-info">
+                <a href="index.html#doctors" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Doctors</a>
+                <h1>Dr. Saba</h1>
+                <span class="degree-badge">Cosmetic Dentistry Specialist</span>
+                <p>Dr. Saba is an accomplished cosmetic dentist with a keen artistic eye and a passion for smile transformation. She combines advanced techniques with a gentle approach to help every patient achieve the radiant smile they deserve.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="profile-section">
+        <div class="container">
+            <div class="profile-grid">
+
+                <div class="profile-card">
+                    <h3><i class="fas fa-graduation-cap"></i> Education & Qualifications</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> BDS â€“ Bachelor of Dental Surgery</li>
+                        <li><i class="fas fa-check-circle"></i> Diploma in Cosmetic Dentistry</li>
+                        <li><i class="fas fa-check-circle"></i> Certified Teeth Whitening Specialist</li>
+                        <li><i class="fas fa-check-circle"></i> Advanced Veneer Placement Training</li>
+                    </ul>
+                </div>
+
+                <div class="profile-card">
+                    <h3><i class="fas fa-stethoscope"></i> Areas of Expertise</h3>
+                    <ul>
+                        <li><i class="fas fa-tooth"></i> Porcelain & Composite Veneers</li>
+                        <li><i class="fas fa-tooth"></i> Professional Teeth Whitening</li>
+                        <li><i class="fas fa-tooth"></i> Smile Makeovers</li>
+                        <li><i class="fas fa-tooth"></i> Dental Bonding & Contouring</li>
+                        <li><i class="fas fa-tooth"></i> Gum Contouring (Aesthetic)</li>
+                    </ul>
+                </div>
+
+                <div class="profile-card">
+                    <h3><i class="fas fa-briefcase"></i> Experience</h3>
+                    <ul>
+                        <li><i class="fas fa-star"></i> 6+ years in cosmetic dentistry</li>
+                        <li><i class="fas fa-star"></i> Performed 500+ smile makeovers</li>
+                        <li><i class="fas fa-star"></i> Known for natural-looking, long-lasting results</li>
+                        <li><i class="fas fa-star"></i> Regularly trained in latest cosmetic techniques</li>
+                    </ul>
+                </div>
+
+                <div class="profile-card">
+                    <h3><i class="fas fa-clock"></i> Availability</h3>
+                    <ul>
+                        <li><i class="fas fa-calendar-check"></i> Monday â€“ Saturday: 9:00 AM â€“ 10:00 PM</li>
+                        <li><i class="fas fa-calendar-check"></i> Sunday: Emergency cases only</li>
+                        <li><i class="fas fa-phone"></i> 0331-0368357</li>
+                        <li><i class="fas fa-envelope"></i> Mzaidali96@gmail.com</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="book-cta">
+        <h2>Book an Appointment with Dr. Saba</h2>
+        <p>Transform your smile â€” book your cosmetic consultation today.</p>
+        <a href="index.html#booking" class="btn">Book Now</a>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hassaan Dental Clinic. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
